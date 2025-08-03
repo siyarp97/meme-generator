@@ -1,0 +1,93 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+nav{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 2rem;
+  padding-inline: 5rem;
+  gap: 1rem;
+  background-color: #369aa343;
+}
+main {
+  height: 85vh;
+  padding: 3rem;
+}
+section{
+  display: flex;
+  flex-direction: column;
+}
+section > button{
+  flex-grow: 1;
+  padding: 1rem;
+  margin-top: 1rem;
+  border:5px solid rgb(82, 13, 142);
+  border-radius: 0.3rem;
+  background-color: rgba(147, 26, 255, 0.93);;
+  color: rgba(213, 213, 213, 0.78);
+}
+
+section > button:hover{
+  background-color: rgba(82, 13, 142, 0.75);
+  cursor: pointer;
+  color:whitesmoke;
+}
+
+.img-box{
+  display: flex;
+  width: 3rem;
+  height: 3rem;
+}
+.img-box > img{
+  width: 100%;
+  height: 100%;
+}
+
+.input-box{
+  display: flex;
+  gap: 3em;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.input-style{
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 0.5rem;
+}
+
+.input-style > input{
+  padding: 0.8rem;
+}
+
+.meme-img{
+  position:relative;
+  text-align: center;
+  display: flex;
+  margin-top: 1rem;
+  height: 50vh;
+  width: 100%;
+}
+.meme-img > img{
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.text-box{
+  width: 100%;
+  height: 100%;
+  padding-block: 1rem;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  justify-content: space-between;
+  align-items: center;
+  color: hotpink;
+  text-shadow: 2px,;
+}
